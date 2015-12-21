@@ -1,4 +1,4 @@
-### Steps for connecting Soltra to FLAREsuite
+### Soltra
 
 
 #### Adding the FLARE server 'site'
