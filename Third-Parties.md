@@ -10,7 +10,7 @@
 4. Click on the 'Security' tab (towards the top left of the UI)
 5. Underneath the Two-Way SSL section, click 'Create Certificate'.
 6. Navigate back to Admin > User. On the right-hand side of the UI, in the row that corresponds to the user you are configuring ('admin' in this case), click the star symbol next to the red X. The tool-tip for this button should read: "Download certificate".
-7. You should now have a .zip file containing the certificate/key pair for this user. You will upload the .crt to FLARE server that you are connecting to through the FLAREadmin user interface.
+7. You should now have a .zip file containing the certificate/key pair for this user. You will upload the .crt to the FLARE server that you are connecting to through the FLAREadmin user interface.
 8. Continue following the instructions below to configure the connection to the FLARE server using these certificates.
 
 ##### II: Adding the FLARE server 'site'
