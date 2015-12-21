@@ -15,7 +15,7 @@ If you do not see a list of collections, attempt to resend the Discovery Request
 2. For a feed that you wish to poll data from, press the '+' to the right of that feed.
 3. Choose an option from the given options. Periodic will occur every `x` number of minutes. Wall-Clock will similarly poll every `x` number of minutes. Manual will require a user to press the poll request button when they would like to poll.
 4. Once the feed has been configured, click on it.
-5. Click the 'Options' tab. Copy and paste the subscription ID given by the FLAREsuite administrator in the Subscription ID field, and press 'Update'.
+5. Click the 'Options' tab. Copy the subscription ID given by the FLAREsuite administrator, and paste into the Subscription ID field. Finish by pressing 'Update'.
 6. The feed should now be configured for polling, and any subsequent poll requests should return a 'Success', and log the number of content blocks received.
 
 Polling manually will initially poll from the 'Sync Start' timestamp, to the current time's timestamp. Polling will advance to the current time, grabbing all content that occurred within that segment. Each subsequent poll will use the last time a manual poll was submitted as its beginning timestamp, and the current time as its ending timestamp. 
