@@ -1,5 +1,6 @@
 #### Soltra
 ##### Configuring certificates for the Soltra client 
+1.
 ##### Adding the FLARE server 'site'
 1. Log-in to the Soltra Edge GUI using your log-in credentials.
 2. Navigate to Admin > Sites. 
