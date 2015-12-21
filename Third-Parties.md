@@ -11,13 +11,15 @@
 5. Underneath the Two-Way SSL section, click 'Create Certificate'.
 6. Navigate back to Admin > User. On the right-hand side of the UI, in the row that corresponds to the user you are configuring ('admin' in this case), click the star symbol next to the red X. The tool-tip for this button should read: "Download certificate".
 7. You should now have a .zip file containing the certificate/key pair for this user. You will upload the .crt to the FLARE server that you are connecting to through the FLAREadmin user interface.
-8. Continue following the instructions below to configure the connection to the FLARE server using these certificates.
+
+Continue following the instructions below to configure the connection to the FLARE server using these certificates.
 
 ##### II: Adding the FLARE server 'site'
 1. Log-in to the Soltra Edge GUI using your log-in credentials.
 2. Navigate to Admin > Sites. 
 3. Click 'add', and fill out the appropriate information. 'Login' should be left blank, as you will be using Two-Way SSL to connect to FLAREsuite.The FLARE discovery URL endpoint should look something like `.../flare/taxii11/discovery`. Finish by pressing 'Add Site'. 
-4. Continue following the instructions below to enable SSL 
+
+Continue following the instructions below to enable SSL 
 
 ##### III: Configuring SSL for the FLARE site
 1. Select the FLARE server site from the list of sites.
