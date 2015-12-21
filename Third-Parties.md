@@ -3,6 +3,9 @@
 Please see the following information on certificates and signing requests before proceeding: <https://forums.soltra.com/index.php?/topic/43-securing-soltra-edge-with-ssl/>
 
 Note: Only the information regarding CSR's (not the information regarding Two-Way SSL) will be necessary for this guide.
+#### Assumptions:
+- You have a Certificate and Key that has been approved as directed by FLAREadmin
+- You have already established and configured an installation of the Soltra Edge interface
 
 ##### I: Configuring certificates for the Soltra client 
 1. Log-in to the Soltra Edge GUI using your log-in credentials.
