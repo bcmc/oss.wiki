@@ -1,6 +1,8 @@
-### Soltra
+# Soltra
 
 **Note: If a Soltra Edge client polls a feed that contains any duplicate STIX Observable IDs, it will return an error and be unsuccessful. Ensure that no duplicates exist for the feed that you are polling. This is typically left to O&M or systems administrators of the FLAREsuite environment.**
+
+
 ##### I: Configuring certificates for the Soltra client 
 1. Log-in to the Soltra Edge GUI using your log-in credentials.
 2. Navigate to Admin > User.
@@ -21,7 +23,7 @@
 1. Select the FLARE server site from the list of sites.
 2. Navigate to the 'Connection' tab.
 3. Towards the bottom of the UI, there will be a row for 'Two-Way'. Press the '+ Upload...' button.
-4. Copy and paste the .crt and .key files (from the generation steps above) contents into their respective text input boxes.
+4. Copy and paste the .crt and .key files contents into their respective text input boxes (use the cert/key from the generation steps in section I)
 5. Press 'Enable Two-Way'
 
 At this point, the connection to FLARE should be complete, and a Discovery Request should successfully send, and a list of collections will automatically populate.
