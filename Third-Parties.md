@@ -8,3 +8,9 @@
 4. Click on the site you just created. A TAXII Discovery Request will automatically be sent to the URL, and you should see a list of collections.
 
 If you do not see a list of collections, attempt to resend the Discovery Request by pressing the 'resend' button. If this results in a failure, ensure that the SSL configuration has been correctly configured.
+##### Configuring feeds
+1. Click the site that has been created for FLARE.
+2. For a feed that you wish to poll data from, press the '+' to the right of that feed.
+3. Choose an option from the given options. Periodic will occur every `x` number of minutes. Wall-Clock will similarly poll every `x` number of minutes. Manual will require a user to press the poll request button when they would like to poll.
+
+Polling manually will initially poll from the 'Sync Start' timestamp, to the current time's timestamp. Polling will advance to the current time, grabbing all content that occurred within that segment. Each subsequent poll will use the last time a manual poll was submitted as its beginning timestamp, and the current time as its ending timestamp. 
