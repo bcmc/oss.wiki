@@ -3,9 +3,6 @@
 Please see the following information on certificates and signing requests before proceeding: <https://forums.soltra.com/index.php?/topic/43-securing-soltra-edge-with-ssl/>
 
 
-**Note: If a Soltra Edge client polls a feed that contains any duplicate STIX Observable IDs, it will return an error and be unsuccessful. Ensure that no duplicates exist for the feed that you are polling. This is typically left to O&M or systems administrators of the FLAREsuite environment.**
-
-
 ##### I: Configuring certificates for the Soltra client 
 1. Log-in to the Soltra Edge GUI using your log-in credentials.
 2. Navigate to Admin > User.
@@ -43,6 +40,7 @@ At this point, the connection to FLARE should be complete, and a Discovery Reque
 
 Polling manually will initially poll from the 'Sync Start' timestamp, to the current time's timestamp. Polling will advance to the current time, grabbing all content that occurred within that segment. Each subsequent poll will use the last time a manual poll was submitted as its beginning timestamp, and the current time as its ending timestamp. 
 
+**Note: If a Soltra Edge client polls a feed that contains any duplicate STIX Observable IDs, it will return an error and be unsuccessful. Ensure that no duplicates exist for the feed that you are polling. This is typically left to O&M or systems administrators of the FLAREsuite environment.**
 ##### Additional functionality
 
 For additional functionality, please consult the appropriate Soltra Edge documentation that matches the version you are using. 
