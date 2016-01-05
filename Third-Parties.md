@@ -22,6 +22,9 @@ Continue following the instructions below to enable SSL
 3. Towards the bottom of the UI, there will be a row for 'Two-Way'. Press the '+ Upload...' button.
 4. Copy and paste the .crt and .key files contents into their respective text input boxes
 5. Press 'Enable Two-Way'
+6. Navigate to 'Admin' > 'System'.
+7. Add 'FLAREgateway' (or the appropriate hostname of the gateway that you are connecting to, and that is configured for the TAXII services. E.g. `FLAREgateway:8443/flare/taxii/poll`). This line might look something like `localhost,127.0.0.1,FLAREgateway`. 
+8. Ensure that the `/etc/hosts` file on the Soltra VM is configured to resolve to whichever host you're trying to connect to.
 
 At this point, the connection to FLARE should be complete, and a Discovery Request should successfully send, and a list of collections will automatically populate.
 
