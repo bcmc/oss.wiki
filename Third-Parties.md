@@ -20,7 +20,7 @@ Continue following the instructions below to enable SSL
 1. Select the FLARE server site from the list of sites.
 2. Navigate to the 'Connection' tab.
 3. Towards the bottom of the UI, there will be a row for 'Two-Way'. Press the '+ Upload...' button.
-4. Copy and paste the .crt and .key files contents into their respective text input boxes (access contents using "openssl x509 -in file.crt" and "openssl rsa -in file.key").
+4. Copy and paste the .crt and .key files contents into their respective text input boxes (access contents using `openssl x509 -in file.crt` and `openssl rsa -in file.key`).
 5. Press 'Enable Two-Way'
 6. Navigate to 'Admin' > 'System'.
 7. Add 'FLAREgateway' (or the appropriate hostname of the gateway that you are connecting to, and that is configured for the TAXII services. E.g. `FLAREgateway:8443/flare/taxii/poll`). This line might look something like `localhost,127.0.0.1,FLAREgateway`. 
